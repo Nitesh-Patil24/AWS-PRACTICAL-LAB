@@ -17,19 +17,22 @@ Focus Areas
 - Monitoring & Troubleshooting
 - Infrastructure Automation
 
-AWS Services & Labs
+## AWS Services & Labs
 
-#| Service| Practical Focus
-01| IAM| Users, Groups, Roles & Policies
-02| EC2| Instance Provisioning & Management
-03| S3| Object Storage & Bucket Management
-04| VPC| VPC, Subnets & Route Tables
-05| EBS| Block Storage Management
-06| Load Balancing| Application Load Balancer
-07| Auto Scaling| Dynamic Infrastructure Scaling
-08| CloudWatch| Monitoring, Metrics & Alarms
-09| Route 53| DNS Configuration
-10| CloudTrail| Account Activity & Auditing
+| No. | AWS Service | Practical Focus |
+|---|---|---|
+| 01 | IAM | Users, Groups, Roles & Policies |
+| 02 | EC2 | Instance Provisioning & Management |
+| 03 | S3 | Object Storage & Bucket Management |
+| 04 | VPC | Networking, Subnets & Route Tables |
+| 05 | EBS | Block Storage Management |
+| 06 | ELB | Application Load Balancing |
+| 07 | Auto Scaling | Dynamic Infrastructure Scaling |
+| 08 | CloudWatch | Monitoring, Metrics & Alarms |
+| 09 | Route 53 | DNS Configuration |
+| 10 | CloudTrail | Account Activity & Auditing |
+
+Repository Structure
 
 Repository Structure
 
