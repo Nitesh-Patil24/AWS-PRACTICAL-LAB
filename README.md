@@ -33,7 +33,7 @@ Focus Areas
 | 10 | CloudTrail | Account Activity & Auditing |
 
 ## Repository Structure
-'''text
+```text
 aws-cloud-practical-labs/
 │
 ├── README.md
@@ -107,7 +107,7 @@ aws-cloud-practical-labs/
 └── resources/
     ├── architecture-diagrams/
     └── reference-notes/
-'''
+```
 
 Lab Documentation Standard
 
