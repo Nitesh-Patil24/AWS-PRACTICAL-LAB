@@ -32,10 +32,8 @@ Focus Areas
 | 09 | Route 53 | DNS Configuration |
 | 10 | CloudTrail | Account Activity & Auditing |
 
-Repository Structure
-
-Repository Structure
-
+## Repository Structure
+'''text
 aws-cloud-practical-labs/
 │
 ├── README.md
@@ -109,6 +107,7 @@ aws-cloud-practical-labs/
 └── resources/
     ├── architecture-diagrams/
     └── reference-notes/
+'''
 
 Lab Documentation Standard
 
