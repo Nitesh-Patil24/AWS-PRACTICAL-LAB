@@ -6,17 +6,17 @@ This module introduces the core concepts of Cloud Computing and Amazon Web Servi
 
 ###📚 Learning Topics
 
-No.| Topic| Coverage
-01| "Introduction to Cloud Computing" (./01-Introduction-to-Cloud-Computing/)| Cloud concepts and benefits
-02| "Cloud Service Models" (./02-Cloud-Service-Models/)| IaaS, PaaS, and SaaS
-03| "Cloud Deployment Models" (./03-Cloud-Deployment-Models/)| Public, Private, and Hybrid Cloud
-04| "Introduction to AWS" (./04-Introduction-to-AWS/)| AWS services and fundamentals
-05| "AWS Global Infrastructure" (./05-AWS-Global-Infrastructure/)| AWS infrastructure overview
-06| "Regions and Availability Zones" (./06-Regions-and-Availability-Zones/)| Regions and AZs
-07| "AWS Management Console" (./07-AWS-Management-Console/)| Console navigation and operations
-08| "AWS CLI Introduction" (./08-AWS-CLI-Introduction/)| CLI setup and commands
-09| "Shared Responsibility Model" (./09-Shared-Responsibility-Model/)| AWS security responsibilities
-10| "AWS Pricing and Billing" (./10-AWS-Pricing-and-Billing/)| Pricing and cost management
+|No.| Topic| Coverage|
+|01| "Introduction to Cloud Computing" (./01-Introduction-to-Cloud-Computing/)| Cloud concepts and benefits|
+|02| "Cloud Service Models" (./02-Cloud-Service-Models/)| IaaS, PaaS, and SaaS|
+|03| "Cloud Deployment Models" (./03-Cloud-Deployment-Models/)| Public, Private, and Hybrid Cloud|
+|04| "Introduction to AWS" (./04-Introduction-to-AWS/)| AWS services and fundamentals|
+|05| "AWS Global Infrastructure" (./05-AWS-Global-Infrastructure/)| AWS infrastructure overview|
+|06| "Regions and Availability Zones" (./06-Regions-and-Availability-Zones/)| Regions and AZs|
+|07| "AWS Management Console" (./07-AWS-Management-Console/)| Console navigation and operations|
+|08| "AWS CLI Introduction" (./08-AWS-CLI-Introduction/)| CLI setup and commands|
+|09| "Shared Responsibility Model" (./09-Shared-Responsibility-Model/)| AWS security responsibilities|
+|10| "AWS Pricing and Billing" (./10-AWS-Pricing-and-Billing/)| Pricing and cost management|
 
 ---
 
