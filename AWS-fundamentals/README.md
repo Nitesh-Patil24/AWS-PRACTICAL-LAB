@@ -7,6 +7,7 @@ This module introduces the core concepts of Cloud Computing and Amazon Web Servi
 ###📚 Learning Topics
 
 |No.| Topic| Coverage|
+|:---|---|---|
 |01| "Introduction to Cloud Computing" (./01-Introduction-to-Cloud-Computing/)| Cloud concepts and benefits|
 |02| "Cloud Service Models" (./02-Cloud-Service-Models/)| IaaS, PaaS, and SaaS|
 |03| "Cloud Deployment Models" (./03-Cloud-Deployment-Models/)| Public, Private, and Hybrid Cloud|
