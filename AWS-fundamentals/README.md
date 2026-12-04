@@ -1,10 +1,10 @@
-☁️ 01. AWS Fundamentals
+#☁️ 01. AWS Fundamentals
 
-📌 Overview
+##📌 Overview
 
 This module introduces the core concepts of Cloud Computing and Amazon Web Services (AWS). It covers cloud fundamentals, AWS infrastructure, management interfaces, security responsibilities, and cost management.
 
-📚 Learning Topics
+###📚 Learning Topics
 
 No.| Topic| Coverage
 01| "Introduction to Cloud Computing" (./01-Introduction-to-Cloud-Computing/)| Cloud concepts and benefits
@@ -20,7 +20,7 @@ No.| Topic| Coverage
 
 ---
 
-🎯 Learning Objectives
+###🎯 Learning Objectives
 
 - Understand cloud computing architecture and fundamentals.
 - Identify AWS services and their use cases.
@@ -30,7 +30,7 @@ No.| Topic| Coverage
 - Understand AWS security and shared responsibilities.
 - Learn AWS pricing, billing, and cost optimization.
 
-🛠️ Practical Approach
+###🛠️ Practical Approach
 
 Each topic follows a structured learning approach:
 
@@ -40,8 +40,8 @@ Each topic follows a structured learning approach:
 4. Screenshots – Maintain visual evidence of practical work.
 5. Troubleshooting – Understand common errors and solutions.
 
-📂 Repository Structure
-
+###📂 Repository Structure
+```
 01-AWS-Fundamentals/
 │
 ├── README.md
@@ -56,10 +56,10 @@ Each topic follows a structured learning approach:
 ├── 08-AWS-CLI-Introduction/
 ├── 09-Shared-Responsibility-Model/
 └── 10-AWS-Pricing-and-Billing/
-
+```
 ---
 
-📖 Learning Outcome
+###📖 Learning Outcome
 
 After completing this module, you will have a foundational understanding of cloud computing, AWS infrastructure, management tools, security principles, and billing concepts.
 
